@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timer</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header id="header">
+      <h1 class="logo">
+        <img src="img/Group.png" alt="위니브" />
+      </h1>
+    </header>
+    <main id="main">
+      <h2 class="main-title">TIMER</h2>
+      <div class="timer-components">
+        <div class="timer-unit">
+          <header class="label">HRS</header>
+          <div class="display" id="hours">00</div>
+        </div>
+
+        <div class="timer-unit">
+          <header class="label">MIN</header>
+          <div class="display" id="minutes">00</div>
+        </div>
+
+        <div class="timer-unit">
+          <header class="label">SEC</header>
+          <div class="display" id="seconds">00</div>
+        </div>
+      </div>
+
+      <div class="btn-components">
+        <button class="start"><span class="start-text">START</span></button>
+        <button class="reset"><span class="reset-text">RESET</span></button>
+      </div>
+    </main>
+    <footer id="footer">
+      <p>&copy; WENIV CORP</p>
+    </footer>
+  </body>
+  <script src="index.js"></script>
+</html>
